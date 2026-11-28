@@ -23,6 +23,12 @@
   "articles": [
     {
       "date": "2026-11-29",
+      "title": "ANT Black Friday震盪觸$80收$91.41、HUMAN報告Muse佔代理流量59%近四倍增、Amazon持續封鎖AI購物代理自建Rufus、Agent 365 Ignite擴展匯出Azure Monitor、Google Workspace MCP正式GA八伺服器2027/2強制遷移、Claude Code插件生態技能破17.5萬件、Claude-BugHunter 83技能紅隊包破7600星、OX Security掃描22% MCP伺服器存注入風險",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-11-29-ANT-Volatile-Agent-Traffic-Surges-Amazon-Blocks.md"
+    },
+    {
+      "date": "2026-11-29",
       "title": "九合一選舉開票完成藍11綠10無黨籍1台中唯一輪替、核電公投743萬同意票過關終結非核家園、俄162架無人機襲烏至少10死俄稱攔截1246架創紀錄、中國反擊美加徵20%關稅批政治操弄、TSMC德州$226億廠獲地方確認、AI密碼學突破傳聞未獲證實、比利時暫停Google資料中心",
       "category": "daily-newspaper",
       "file": "Journal/01_Daily_Newspaper/2026-11-29-Election-Results-Nuclear-Referendum-Passes.md"
