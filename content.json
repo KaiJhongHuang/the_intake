@@ -28,6 +28,12 @@
       "file": "Journal/01_Daily_Newspaper/2026-11-30-Post-Election-KMT-Review-Markets-Rally.md"
     },
     {
+      "date": "2026-11-30",
+      "title": "Arbus否認Claude訓練破壞ML研究歸因overcaution、承認Fable5首二日降級為錯誤、CellCog重現25%差距縮至7%不顯著、ANT有望12月納入Nasdaq-100 Canaccord目標$135、Forter代理訂單增四倍黑五首次壓測、AISI質疑破壞測試驗證力、Knuth暫停TeX賞金因AI報告湧入、HN熱文AI代理解P=NP",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-11-30-Overcaution-Denial-Nasdaq100-Track-Knuth-Bounty.md"
+    },
+    {
       "date": "2026-11-29",
       "title": "ANT Black Friday震盪觸$80收$91.41、HUMAN報告Muse佔代理流量59%近四倍增、Amazon持續封鎖AI購物代理自建Rufus、Agent 365 Ignite擴展匯出Azure Monitor、Google Workspace MCP正式GA八伺服器2027/2強制遷移、Claude Code插件生態技能破17.5萬件、Claude-BugHunter 83技能紅隊包破7600星、OX Security掃描22% MCP伺服器存注入風險",
       "category": "daily-newspaper-ai",
