@@ -22,6 +22,12 @@
   ],
   "articles": [
     {
+      "date": "2026-11-30",
+      "title": "國民黨開輔選檢討會議彭博稱北京布局受挫、花蓮雲林啟動驗票、黃仁勳12/1閉門作證三眾院委員會、美股黑五週漲逾5%、OPEC+決定2027產量框架、TSMC推AI設計套件、Google Antigravity移除5模型免費層、OpenAI Agent Builder終止",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-11-30-Post-Election-KMT-Review-Markets-Rally.md"
+    },
+    {
       "date": "2026-11-29",
       "title": "ANT Black Friday震盪觸$80收$91.41、HUMAN報告Muse佔代理流量59%近四倍增、Amazon持續封鎖AI購物代理自建Rufus、Agent 365 Ignite擴展匯出Azure Monitor、Google Workspace MCP正式GA八伺服器2027/2強制遷移、Claude Code插件生態技能破17.5萬件、Claude-BugHunter 83技能紅隊包破7600星、OX Security掃描22% MCP伺服器存注入風險",
       "category": "daily-newspaper-ai",
