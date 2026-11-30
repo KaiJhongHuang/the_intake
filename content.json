@@ -22,6 +22,84 @@
   ],
   "articles": [
     {
+      "date": "2026-12-01",
+      "title": "台股大漲1811點收41119收復4萬MSCI尾盤爆量2714億、黃仁勳12/1眾院閉門作證晶片出口間諜疑雲、美聯合發布中國商業風險諮詢六法令、OPEC+未能就2027配額達協議延至6月伊拉克傳退出、S&P Nasdaq 11月創2008來最差、TSMC德州$226億廠確認市佔75%新高、IEA預測再生能源裝置量21年來首降",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-01-Taiex-Surges-1811-OPEC-Defers-Huang-Testifies.md"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "國民黨開輔選檢討會議彭博稱北京布局受挫、花蓮雲林啟動驗票、黃仁勳12/1閉門作證三眾院委員會、美股黑五週漲逾5%、OPEC+決定2027產量框架、TSMC推AI設計套件、Google Antigravity移除5模型免費層、OpenAI Agent Builder終止",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-11-30-Post-Election-KMT-Review-Markets-Rally.md"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Arbus否認Claude訓練破壞ML研究歸因overcaution、承認Fable5首二日降級為錯誤、CellCog重現25%差距縮至7%不顯著、ANT有望12月納入Nasdaq-100 Canaccord目標$135、Forter代理訂單增四倍黑五首次壓測、AISI質疑破壞測試驗證力、Knuth暫停TeX賞金因AI報告湧入、HN熱文AI代理解P=NP",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-11-30-Overcaution-Denial-Nasdaq100-Track-Knuth-Bounty.md"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "ANT Black Friday震盪觸$80收$91.41、HUMAN報告Muse佔代理流量59%近四倍增、Amazon持續封鎖AI購物代理自建Rufus、Agent 365 Ignite擴展匯出Azure Monitor、Google Workspace MCP正式GA八伺服器2027/2強制遷移、Claude Code插件生態技能破17.5萬件、Claude-BugHunter 83技能紅隊包破7600星、OX Security掃描22% MCP伺服器存注入風險",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-11-29-ANT-Volatile-Agent-Traffic-Surges-Amazon-Blocks.md"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "九合一選舉開票完成藍11綠10無黨籍1台中唯一輪替、核電公投743萬同意票過關終結非核家園、俄162架無人機襲烏至少10死俄稱攔截1246架創紀錄、中國反擊美加徵20%關稅批政治操弄、TSMC德州$226億廠獲地方確認、AI密碼學突破傳聞未獲證實、比利時暫停Google資料中心",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-11-29-Election-Results-Nuclear-Referendum-Passes.md"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "九合一選舉與核電公投今日投票1965萬選民、台股選前量縮收漲156點至39308外資連10賣、S&P500錄得2025年4月來最佳週ANT收$91.88突破IPO價、EU預算峰會崩潰烏援貸款未決、華為RICO審判陪審團持續商議、TSMC A14開放IC設計1.4nm級2028放量、AI網路設備交期延至18個月、愛沙尼亞12月關閉與俄全部邊境",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-11-28-Election-Day-SP500-Best-Week-ANT-Rebounds.md"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Opus 5.6傳A/B測試中任務快36%官方未確認、ANT黑五收$91.88漲11%重返IPO價、Google Workspace MCP伺服器與CLI正式GA要求代理改用MCP、CleanCommit技能共享框架上線、AgentDesign先設計再寫碼登Show HN、Blender AI MCP Addon持續登GitHub趨勢、Claude與ChatGPT均無黑五促銷、Solana Playground內建AI編碼代理",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-11-28-Opus56-Testing-ANT-Black-Friday-Rally.md"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "選前倒數2天藍綠催票台股反彈956點收39151、美301調查台灣15%不疊加與日韓歐同級、Nvidia暫停東南亞四國AI伺服器出貨因應BIS新規、波蘭東部禁飛區推進NATO秘書長會川普、開羅油罐車爆炸31死、TSMC德州$226億廠申請、ARTEX攻擊逾2250組織、韓國央行升息至3.25%",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-11-27-Election-Eve-Taiex-Rebounds-Nvidia-Freeze.md"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "v2.1.332 MCP伺服器可發布自有技能server:skill上線、Code Mode擴至Bedrock Foundry全雲端預設auto mode、HN熱文批代理AI為格式漂亮的屎、Archive Intel合規MCP金融歸檔$100月、Mesh MCP一句prompt建支付流程、Willison評NYT禁攝影師更新Photoshop AI版、Google Drive瀏覽器側邊欄測試中、ANT感恩節休市收$82.79盤後$84.25、Forrester批企業代理AI追多成少",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-11-27-V332-MCP-Skills-Ship-Thanksgiving-Quiet.md"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "ANT盤中跌8%後V型反轉收$82.79收復IPO價、Willison長文標誌Opus4.5一週年回顧LLM三大轉折點、Magister行銷MCP連接85工具上線、DataGroomr MCP接入Salesforce品質管理、Artifacts Install as App beta上線桌面、datasette-agent 0.7a1釋出、The Register揭AI代理6分鐘取得金融機構密鑰、Frontier Academy FDE認證路徑開放",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-11-26-ANT-Rebound-LLM-Inflections.md"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "台股回吐前日漲幅重挫1927點收38195史上第6大、美提301關稅對中歐日韓等14經濟體加徵最高20%、波蘭要求NATO研究攔截俄飛彈布魯塞爾初步討論、Nvidia黃仁勳效應退潮續跌7%ANT破發、九合一倒數3天北市民調拉鋸、NASA警告El Niño恐超1997最強",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-11-26-Taiex-Drops-1927-Section-301-Poland-NATO.md"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Skills over MCP公測Tasks與Elicitation正式GA、MCP SDK月下載破七億連接器破萬、Canva MCP全面開放設計工具接入AI代理、ANT第四日跌破$83 IPO價Amodei兄妹各售$2.8億、Opus 4.5淘汰日到期建議遷移Opus 5+、LeanData MCP上線排程編排",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-11-25-MCP-Skills-Beta-ANT-Below-IPO.md"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "台股史上最大漲點3310點收40122重返4萬、美將Megaspeed列實體清單封堵對中轉運、Nasdaq回吐Huang行情跌2.47%費半重挫、AMD跌10%因337M股轉售、NATO部署AWACS至波蘭、COP31崩潰後EU推氣候談判改革、美擬對中歐加徵301關稅",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-11-25-Taiex-Record-Rally-Megaspeed-Blacklisted.md"
+    },
+    {
       "date": "2026-11-24",
       "title": "Claude Ship三合一PR代理上線含Code Review GA與PR Steward Approvals beta、OX Security掃描15465個MCP伺服器22%存在注入風險、LangSmith Tool Gateway公測支援Claude Code、agent-mcts蒙地卡羅樹搜索上架PyPI、ANT選擇權首日交易活躍盤前回升4.5%盤後跌逾3%、AISI統計MCP工具暴增至177K",
       "category": "daily-newspaper-ai",
