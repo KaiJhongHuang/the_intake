@@ -22,6 +22,12 @@
   ],
   "articles": [
     {
+      "date": "2026-12-02",
+      "title": "黃仁勳國會閉門作證否認知情間諜為婚外情道歉、金正恩抵北京首次國事訪問會習近平、西班牙PP與Vox勝選桑切斯八年執政終結極右自佛朗哥來首入閣、俄飛彈無人機襲基輔6死英大使官邸受損、美股12月首日反彈Nasdaq漲1.31%脫離2008來最差11月、TSMC AI設計套件1.4nm壓縮33%市佔料71.3%、AWS Ergo開源1.1T模型Burnham呼籲AI安全護欄",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-02-Huang-Testifies-Kim-Visits-Beijing.md"
+    },
+    {
       "date": "2026-12-01",
       "title": "Projects擴展至Team與Enterprise beta 12/9預設啟用、ANT 11/30收盤加入MSCI全球標準指數大盤股區段12/1生效、Nasdaq-100排名基準日預計12/21納入、FTSE Russell確認快速納入12/18、MCP工具描述97%存在缺陷研究、Alike種子輪$550萬協調編碼代理、自託管AI代理回潮登HN首頁、指數被動買盤估$190億",
       "category": "daily-newspaper-ai",
