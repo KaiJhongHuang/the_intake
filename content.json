@@ -29,6 +29,12 @@
     },
     {
       "date": "2026-12-02",
+      "title": "AWS re:Invent Claude首次進駐企業機房AI Factories與Nitro v7隔離、Anthropic延遲下一代模型預訓練六週至2027/1逾百人轉安全、Suleyman批Claude welfare very dangerous、Claude Apple Watch全方案上線搶先OpenAI、Astral ty 1.0穩定版OpenAI報告24倍加速、GitHub Trending近半代理技能專案BugHunter+1500星、ANT MSCI生效JPMorgan估Nasdaq-100被動買盤$127億",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-02-AWS-On-Prem-Model-Pause-Ty-Ships.md"
+    },
+    {
+      "date": "2026-12-02",
       "title": "黃仁勳國會閉門作證否認知情間諜為婚外情道歉、金正恩抵北京首次國事訪問會習近平、西班牙PP與Vox勝選桑切斯八年執政終結極右自佛朗哥來首入閣、俄飛彈無人機襲基輔6死英大使官邸受損、美股12月首日反彈Nasdaq漲1.31%脫離2008來最差11月、TSMC AI設計套件1.4nm壓縮33%市佔料71.3%、AWS Ergo開源1.1T模型Burnham呼籲AI安全護欄",
       "category": "daily-newspaper",
       "file": "Journal/01_Daily_Newspaper/2026-12-02-Huang-Testifies-Kim-Visits-Beijing.md"
