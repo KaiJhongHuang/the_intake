@@ -22,6 +22,12 @@
   ],
   "articles": [
     {
+      "date": "2026-12-04",
+      "title": "台股漲791點收42043重返42000、黃仁勳參院作證首度承認晶片走私、俄襲基輔購物中心4死促各國撤使館、比特幣暴跌13%、雲林驗票12/7啟動差距173票、MiniMax M4發布非Nvidia硬體優化、Canva自租GPU降成本85%、TSMC A14瞄準2028量產、Qwen未修改解讀腦波準確率近半",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-04-Taiex-Rallies-791-Huang-Senate-BTC-Crash.md"
+    },
+    {
       "date": "2026-12-03",
       "title": "Anthropic幸福感研究刻意使用勝使用量2192人追蹤、ANT週漲34%至$110分析師稱不回$100 Nasdaq-100待納、HN prompt cache五分鐘TTL成本引443分熱議、Willison啟動Datasette聖誕日曆25天功能展示1.0a45/a46連發、Oscilar推Know Your Agent即時偵測AI代理、GovAI $18M融資AI代理處理市政文書、AT Protocol Spaces公測權限資料層上線",
       "category": "daily-newspaper-ai",
