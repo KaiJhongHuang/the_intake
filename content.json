@@ -23,6 +23,12 @@
   "articles": [
     {
       "date": "2026-12-05",
+      "title": "v2.1.336/337連發Admin Console hooks狀態列用量%插件Git安裝、AWS Greenlight自動推理守護代理Strands Box沙盒阻斷、Zapier Agent-Built Zaps公測MCP自建自動化免費至1月、ServiceNow整合Bedrock AgentCore即時代理治理、Perplexity揭CAIRN自主代理攻擊未遂、ANT Nasdaq-100倒數12/11公布JPM估$127億買盤、Claude-BugHunter單日+1422星破20K",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-05-V337-Ships-Greenlight-Governs-Zapier-Beta.md"
+    },
+    {
+      "date": "2026-12-05",
       "title": "台股跌1079點收40963失守41K、卓榮泰不副署普發2萬批違憲、TSMC Fab5動土$265B川普稱$365B遭更正、OpenAI營收$50B落後20%GPT-6.2低迷觸發AI拋售、俄彈道飛彈再襲基輔2死12傷、S&P跌1.47%Nasdaq跌2.37%比特幣跌破$51K、歐洲主權AI伺服器SiPearl交付、腦波AI Sabi單次36%合併76%、牛津太陽能材料電荷損失減75%",
       "category": "daily-newspaper",
       "file": "Journal/01_Daily_Newspaper/2026-12-05-Fab5-Groundbreaking-AI-Selloff.md"
