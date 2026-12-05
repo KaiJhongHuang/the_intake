@@ -22,6 +22,12 @@
   ],
   "articles": [
     {
+      "date": "2026-12-06",
+      "title": "花蓮驗票啟動雲林12/7跟進差173票2名冊餘票未獲、外匯存底連三月降創19月新低、八席補選國民黨七席高牆、中國公開人形機器人戰士指揮四腳機器狼珠海航展12/7登場、美警示在中企業風險、黃仁勳12/9再赴眾院、ANT Nasdaq-100倒數12/11公布JPM估$127億買盤、Qwen4開源筆電可跑、中國開源模型落後前沿約六個月",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-06-Recounts-Roll-Robot-Soldier-Zhuhai-Eve.md"
+    },
+    {
       "date": "2026-12-05",
       "title": "v2.1.336/337連發Admin Console hooks狀態列用量%插件Git安裝、AWS Greenlight自動推理守護代理Strands Box沙盒阻斷、Zapier Agent-Built Zaps公測MCP自建自動化免費至1月、ServiceNow整合Bedrock AgentCore即時代理治理、Perplexity揭CAIRN自主代理攻擊未遂、ANT Nasdaq-100倒數12/11公布JPM估$127億買盤、Claude-BugHunter單日+1422星破20K",
       "category": "daily-newspaper-ai",
