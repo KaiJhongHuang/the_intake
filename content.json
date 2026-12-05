@@ -23,6 +23,12 @@
   "articles": [
     {
       "date": "2026-12-06",
+      "title": "Anthropic與OpenAI聯合揭密碼學弱點RSA未破國會要求機密簡報、Tallinn呼籲暫停所有AI訓練建驗證護欄、FBI警告自主AI代理攻擊已為現行威脅、Akamai代理安全覆蓋多雲2027Q1、Datasette Advent Day4 WASM版、mattpocock/skills 308K星霸榜",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-06-PQC-Joint-Alert-Tallinn-Pause.md"
+    },
+    {
+      "date": "2026-12-06",
       "title": "花蓮驗票啟動雲林12/7跟進差173票2名冊餘票未獲、外匯存底連三月降創19月新低、八席補選國民黨七席高牆、中國公開人形機器人戰士指揮四腳機器狼珠海航展12/7登場、美警示在中企業風險、黃仁勳12/9再赴眾院、ANT Nasdaq-100倒數12/11公布JPM估$127億買盤、Qwen4開源筆電可跑、中國開源模型落後前沿約六個月",
       "category": "daily-newspaper",
       "file": "Journal/01_Daily_Newspaper/2026-12-06-Recounts-Roll-Robot-Soldier-Zhuhai-Eve.md"
