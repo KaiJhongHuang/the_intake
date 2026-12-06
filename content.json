@@ -23,6 +23,12 @@
   "articles": [
     {
       "date": "2026-12-07",
+      "title": "Datasette Advent Day6展示Apps沙盒應用、HN苦澀教訓代理記憶熱文383分、阿里雲CLI被揭向AI代理發送注入提示、Trail-Code跨代理共享記憶MCP、datasette-llm 0.2a0發布、Claude Design獨立站12/14關閉、ANT確認12/21入Nasdaq-100 JPM估$127億被動買盤",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-07-Advent-Apps-Memory-Lesson-Alibaba.md"
+    },
+    {
+      "date": "2026-12-07",
       "title": "雲林驗票13組啟動差173票、台中13票所同票爭議中選會需說明、以軍擊殺哈瑪斯武裝翼首領Sabih及3指揮官、Eisenkot組閣協議48席少數政府、珠海航展30周年開幕50國參展、Blanche稱Nvidia無犯罪證據、TSMC亞州12廠1.8萬就業、HPE AI預算月燒季額、北極海冰加速消失",
       "category": "daily-newspaper",
       "file": "Journal/01_Daily_Newspaper/2026-12-07-Yunlin-Recount-Hamas-Chief-Zhuhai-Opens.md"
