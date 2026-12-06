@@ -22,6 +22,12 @@
   ],
   "articles": [
     {
+      "date": "2026-12-07",
+      "title": "雲林驗票13組啟動差173票、台中13票所同票爭議中選會需說明、以軍擊殺哈瑪斯武裝翼首領Sabih及3指揮官、Eisenkot組閣協議48席少數政府、珠海航展30周年開幕50國參展、Blanche稱Nvidia無犯罪證據、TSMC亞州12廠1.8萬就業、HPE AI預算月燒季額、北極海冰加速消失",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-07-Yunlin-Recount-Hamas-Chief-Zhuhai-Opens.md"
+    },
+    {
       "date": "2026-12-06",
       "title": "Anthropic與OpenAI聯合揭密碼學弱點RSA未破國會要求機密簡報、Tallinn呼籲暫停所有AI訓練建驗證護欄、FBI警告自主AI代理攻擊已為現行威脅、Akamai代理安全覆蓋多雲2027Q1、Datasette Advent Day4 WASM版、mattpocock/skills 308K星霸榜",
       "category": "daily-newspaper-ai",
