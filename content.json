@@ -23,6 +23,12 @@
   "articles": [
     {
       "date": "2026-12-08",
+      "title": "Claude 53分鐘中斷快速恢復、Willison發布LLM UI Smells稽核清單與Cohere即時轉錄Demo、Vercel MCP開放AI Gateway四項推論工具、Datasette Advent Day6 Apps沙盒應用、icm-architect單日+2723星登趨勢、ANT確認12/21納入Nasdaq-100收$121歷史新高",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-08-Brief-Outage-Vercel-MCP-Ships.md"
+    },
+    {
+      "date": "2026-12-08",
       "title": "台股暴跌2077點史上第4大收38886失守39K、Nvidia延遲10-Q揭內控缺失審查台灣出貨仁寶華碩暫停、雲林驗票啟動差173票、S&P跌1.02%Tesla暴跌10%Nvidia跌6%、珠海航展30周年開幕、Google Gemini API漲價倍增、AI偽造SSO憑證攻破三組織、EPFL馴服湍流電漿助核融合",
       "category": "daily-newspaper",
       "file": "Journal/01_Daily_Newspaper/2026-12-08-Taiex-Crashes-2077-Nvidia-Delays-10Q.md"
