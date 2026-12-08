@@ -22,6 +22,12 @@
   ],
   "articles": [
     {
+      "date": "2026-12-09",
+      "title": "台股震盪翻紅收38976漲90點量縮6087億、雲林驗票第2天票袋破損爭議、普發2萬卓榮泰拒副署藍委告發、FOMC兩日會議開始升息預期逾80%、AfD Siegmund當選薩克森-安哈爾特邦長二戰後首個極右州政府、Nvidia 10-Q截止日12/9逼近PwC撤回簽核、逾1500份合約禁AI基準測試",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-09-AfD-First-Premier-FOMC-Opens-Taiex-Rebounds.md"
+    },
+    {
       "date": "2026-12-08",
       "title": "Claude 53分鐘中斷快速恢復、Willison發布LLM UI Smells稽核清單與Cohere即時轉錄Demo、Vercel MCP開放AI Gateway四項推論工具、Datasette Advent Day6 Apps沙盒應用、icm-architect單日+2723星登趨勢、ANT確認12/21納入Nasdaq-100收$121歷史新高",
       "category": "daily-newspaper-ai",
