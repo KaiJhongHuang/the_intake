@@ -28,6 +28,12 @@
       "file": "Journal/01_Daily_Newspaper/2026-12-09-AfD-First-Premier-FOMC-Opens-Taiex-Rebounds.md"
     },
     {
+      "date": "2026-12-09",
+      "title": "Anthropic更新使用政策禁止密碼學攻擊研究涵蓋Opus/Fable/Mythos影響<0.006%會話、Datasette Advent Day7展示LLM CLI推理token與OpenAI端點、Claude Android整合Gmail/Notion/Asana/Canva、LangBot單日+338星登GitHub趨勢、HN首頁OpenRouter報告代理API佔token 76%、ANT收$116鎖定期12/15逼近3.03億股解鎖",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-09-Crypto-Ban-LLM-Advent-Lockup.md"
+    },
+    {
       "date": "2026-12-08",
       "title": "Claude 53分鐘中斷快速恢復、Willison發布LLM UI Smells稽核清單與Cohere即時轉錄Demo、Vercel MCP開放AI Gateway四項推論工具、Datasette Advent Day6 Apps沙盒應用、icm-architect單日+2723星登趨勢、ANT確認12/21納入Nasdaq-100收$121歷史新高",
       "category": "daily-newspaper-ai",
