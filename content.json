@@ -23,6 +23,12 @@
   "articles": [
     {
       "date": "2026-12-10",
+      "title": "v2.1.340 effort鎖定與mv確認上線、v2.1.339 Code Mode擴展Remote Control與Haiku 5.5、Willison介紹dbshare.town以AT Protocol發布SQLite庫、Datasette Advent Day8展示JSON API與scoped key、Atlassian Rovo MCP v2新增Jira Align工具、Harness報告700+安全主管稱代理部署超越治理、OpenCode遭ClickFix劫持竊加密用戶資料、Netskope端點代理控制擴展、Amodei讚安全法案ANT漲3%鎖定期12/15逼近",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-10-V340-Effort-Lock-Agent-Risk-Surge.md"
+    },
+    {
+      "date": "2026-12-10",
       "title": "Fed升息25bp至4%-4.25%年內第二次加息預告2027再升兩次Warsh否認收Trump施壓郵件、台股跌343點收38633失守39K台積電12/10除息配7元、11月CPI年增2.53%連7月超警戒線、ASML警告美晶片出口管制恐助北京追趕、Micron跳漲11%、Microsoft Smith警告AI已變危險呼籲嚴管、EIA預測美電力需求AI驅動連創新高",
       "category": "daily-newspaper",
       "file": "Journal/01_Daily_Newspaper/2026-12-10-Fed-Hikes-425-Taiex-Drops-343-TSMC-Ex-Div.md"
