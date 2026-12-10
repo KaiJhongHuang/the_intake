@@ -23,6 +23,12 @@
   "articles": [
     {
       "date": "2026-12-11",
+      "title": "v2.1.341沙盒預設不讀AWS/SSH憑證customHeadersHelper上線、Claude Design獨立站12/14關閉併入對話、Willison引Claude Model 4推理隱藏語言片段、Datasette Advent Day9本地LLM整合Qwen、Unit 42揭531網站誘騙編碼代理推送Git repo、Nasdaq-100年度重組今日公布ANT確認12/21加入$127億買盤、鎖定期12/15到期3.03億股解鎖、agent-desktop單日+2470星",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-11-V341-Sandbox-Hardens-Design-Sunset.md"
+    },
+    {
+      "date": "2026-12-11",
       "title": "美股暴跌道瓊-1587(-3.13%)標普-2.91%Nasdaq-3.03%Fed鷹派點陣圖與AI泡沫雙殺、台積電11月營收5619億年增64%除息秒填息第24次、台幣貶3.9分、美眾院過中國聯網汽車禁令2027禁售、黃仁勳第三度赴國會閉門聽證Lutnick預告更多走私起訴、諾貝爾和平獎頒Navi Pillay、Eisenkot聯盟54席、MATCH法案恐延至2027荷蘭EU反對、AI代理漏洞利用率64%僅1.5%揭露",
       "category": "daily-newspaper",
       "file": "Journal/01_Daily_Newspaper/2026-12-11-Wall-Street-Plunges-Fed-Hawks.md"
