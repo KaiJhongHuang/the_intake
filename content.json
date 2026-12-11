@@ -22,6 +22,12 @@
   ],
   "articles": [
     {
+      "date": "2026-12-12",
+      "title": "台股崩跌2065點史上第6大跌點收36814台積電跌100元、Fed鷹派與AI基建疑慮雙殺亞洲科技股全倒、川普宣布俄烏新年假期停火換俘3404人、習近平確認赴邁阿密G20川習四會、花蓮驗票完成張峻將提選舉無效訴訟、OpenAI推出GPT-6.3 Astra原生音視訊24hr Persistent模式、莫迪訪加拿大擬簽CEPA自貿協定",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-12-Taiex-Crashes-2065-Holiday-Ceasefire.md"
+    },
+    {
       "date": "2026-12-11",
       "title": "v2.1.341沙盒預設不讀AWS/SSH憑證customHeadersHelper上線、Claude Design獨立站12/14關閉併入對話、Willison引Claude Model 4推理隱藏語言片段、Datasette Advent Day9本地LLM整合Qwen、Unit 42揭531網站誘騙編碼代理推送Git repo、Nasdaq-100年度重組今日公布ANT確認12/21加入$127億買盤、鎖定期12/15到期3.03億股解鎖、agent-desktop單日+2470星",
       "category": "daily-newspaper-ai",
