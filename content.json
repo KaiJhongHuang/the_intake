@@ -22,6 +22,24 @@
   ],
   "articles": [
     {
+      "date": "2026-12-12",
+      "title": "台股崩跌2065點史上第6大跌點收36814台積電跌100元、Fed鷹派與AI基建疑慮雙殺亞洲科技股全倒、川普宣布俄烏新年假期停火換俘3404人、習近平確認赴邁阿密G20川習四會、花蓮驗票完成張峻將提選舉無效訴訟、OpenAI推出GPT-6.3 Astra原生音視訊24hr Persistent模式、莫迪訪加拿大擬簽CEPA自貿協定",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-12-Taiex-Crashes-2065-Holiday-Ceasefire.md"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Claude Duet結束研究預覽正式GA 153國免候名單Pro/Max/Ultra/Team可用、Nasdaq-100完整重組名單12/11盤後公布ANT確認12/21加入CoreWeave傳剔除、鎖定期12/15逼近303M股解鎖$269億、Action1 MCP Server唯讀端點管理接入、Datasette Advent Day10 sqlite-utils migrations、HN熱文bitter lesson for agent memory 717分、hermes-agent 270K星穩居趨勢榜首、Apify MCP Server單日+179星",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-12-Duet-GA-153-Countries-Nasdaq-Reshuffle.md"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "v2.1.341沙盒預設不讀AWS/SSH憑證customHeadersHelper上線、Claude Design獨立站12/14關閉併入對話、Willison引Claude Model 4推理隱藏語言片段、Datasette Advent Day9本地LLM整合Qwen、Unit 42揭531網站誘騙編碼代理推送Git repo、Nasdaq-100年度重組今日公布ANT確認12/21加入$127億買盤、鎖定期12/15到期3.03億股解鎖、agent-desktop單日+2470星",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-11-V341-Sandbox-Hardens-Design-Sunset.md"
+    },
+    {
       "date": "2026-12-11",
       "title": "美股暴跌道瓊-1587(-3.13%)標普-2.91%Nasdaq-3.03%Fed鷹派點陣圖與AI泡沫雙殺、台積電11月營收5619億年增64%除息秒填息第24次、台幣貶3.9分、美眾院過中國聯網汽車禁令2027禁售、黃仁勳第三度赴國會閉門聽證Lutnick預告更多走私起訴、諾貝爾和平獎頒Navi Pillay、Eisenkot聯盟54席、MATCH法案恐延至2027荷蘭EU反對、AI代理漏洞利用率64%僅1.5%揭露",
       "category": "daily-newspaper",
