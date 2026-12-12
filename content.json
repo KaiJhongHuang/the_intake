@@ -28,6 +28,12 @@
       "file": "Journal/01_Daily_Newspaper/2026-12-13-Serbia-Blast-Oil-Plunge-G20.md"
     },
     {
+      "date": "2026-12-13",
+      "title": "GPT-6.3 Astra原生音視訊24hr Persistent模式上線API $8/$40、TensorFlow 2.22進入維護模式Google停新功能開發讓位PyTorch、TRACE Act跨黨派提案要求開源AI平台KYC驗證、Claude Code v2.1.346修worktree刪除bug共83項、ARTEX AI框架攻擊IIS CVE-2026-142748、HN辯論AI殺死Advent of Code 2026縮至12天、Nasdaq-100五進五出確認ANT 12/21加入CoreWeave出局、ANT收$121鎖定期12/15 T-3天303M股解鎖、Cosmopolitan v5.0登HN #2",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-13-Astra-Persistent-TensorFlow-Sunset-TRACE-Act.md"
+    },
+    {
       "date": "2026-12-12",
       "title": "台股崩跌2065點史上第6大跌點收36814台積電跌100元、Fed鷹派與AI基建疑慮雙殺亞洲科技股全倒、川普宣布俄烏新年假期停火換俘3404人、習近平確認赴邁阿密G20川習四會、花蓮驗票完成張峻將提選舉無效訴訟、OpenAI推出GPT-6.3 Astra原生音視訊24hr Persistent模式、莫迪訪加拿大擬簽CEPA自貿協定",
       "category": "daily-newspaper",
