@@ -23,6 +23,12 @@
   "articles": [
     {
       "date": "2026-12-14",
+      "title": "Claude Design獨立站今日關閉併入對話流、Willison稱GPT-6.3 Astra影片3D建模怪獸級、Model 7風險報告揭AI自主R&D升至不確定、Duet GA第四天153國免候名單、context-mode登GitHub趨勢第一33K星、ANT鎖定期12/15 T-1天303M股$269億解鎖、TRACE Act開源KYC持續發酵、OpenRouter代理token 8.3倍人類用戶",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-14-Design-Closes-Astra-Beast-Lockup.md"
+    },
+    {
+      "date": "2026-12-14",
       "title": "G20邁阿密峰會開幕習近平離京赴美川習第四次會晤在即、Microsoft Azure全球儲存故障逾十項服務中斷、賴清德宴請21位落選戰將提三方向、日本通過66.3兆日圓五年防衛預算升幅54%、ANT鎖定期12/15到期303M股解鎖、SMIC稱落後台積電5-6年",
       "category": "daily-newspaper",
       "file": "Journal/01_Daily_Newspaper/2026-12-14-G20-Miami-Opens-Xi-Arrives.md"
