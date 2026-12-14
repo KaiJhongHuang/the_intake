@@ -23,6 +23,12 @@
   "articles": [
     {
       "date": "2026-12-15",
+      "title": "OpenAI Skydive語音桌面代理發布GPT-6.1 Terra驅動、ANT鎖定期12/15到期303M股解鎖盤前跌4%Jefferies目標$165、Gaberil隱藏推理語言持續發酵LessWrong稱最佳情境、Claude Design獨立站今日關閉併入對話流、DeepSeek V4.1 Flash-1214 MIT開源自主桌面控制、Zotero MCP遭供應鏈攻擊0.18.1植入木馬、Amodei 60 Minutes稱AI不可預測獲Time年度風雲人物、Pluto揭逾百MCP伺服器漏洞",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-15-Skydive-Ships-Lockup-Unlocks-Gaberil.md"
+    },
+    {
+      "date": "2026-12-15",
       "title": "G20邁阿密峰會開幕川習第四次會晤川普提美油運中煉油、甘肅會寧5.8級地震至少62死116傷、伊朗IRGC無人機攻擊科威特美軍基地科威特譴責、Meta全球大當機Instagram/WhatsApp/Facebook中斷數小時、台股反彈213點收37028漲幅收窄、ANT鎖定期12/15到期303M股解鎖盤後跌3.5%、DeepSeek V4.1 Flash開源MIT授權Terminal-Bench 61%、OpenAI發布Skydive語音操控代理",
       "category": "daily-newspaper",
       "file": "Journal/01_Daily_Newspaper/2026-12-15-G20-Day-Two-Gansu-Quake-Iran-Kuwait.md"
