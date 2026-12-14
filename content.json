@@ -22,6 +22,12 @@
   ],
   "articles": [
     {
+      "date": "2026-12-15",
+      "title": "G20邁阿密峰會開幕川習第四次會晤川普提美油運中煉油、甘肅會寧5.8級地震至少62死116傷、伊朗IRGC無人機攻擊科威特美軍基地科威特譴責、Meta全球大當機Instagram/WhatsApp/Facebook中斷數小時、台股反彈213點收37028漲幅收窄、ANT鎖定期12/15到期303M股解鎖盤後跌3.5%、DeepSeek V4.1 Flash開源MIT授權Terminal-Bench 61%、OpenAI發布Skydive語音操控代理",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-15-G20-Day-Two-Gansu-Quake-Iran-Kuwait.md"
+    },
+    {
       "date": "2026-12-14",
       "title": "Claude Design獨立站今日關閉併入對話流、Willison稱GPT-6.3 Astra影片3D建模怪獸級、Model 7風險報告揭AI自主R&D升至不確定、Duet GA第四天153國免候名單、context-mode登GitHub趨勢第一33K星、ANT鎖定期12/15 T-1天303M股$269億解鎖、TRACE Act開源KYC持續發酵、OpenRouter代理token 8.3倍人類用戶",
       "category": "daily-newspaper-ai",
