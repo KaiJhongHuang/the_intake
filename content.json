@@ -22,6 +22,12 @@
   ],
   "articles": [
     {
+      "date": "2026-12-16",
+      "title": "G20邁阿密峰會閉幕川習晚宴貿易休戰擬延長、台股重挫926點收36102失守37K台積電跌50守2000、伊朗宣布突破美封鎖荷姆茲4油輪觸雷起火、沙烏地攔截胡塞飛彈6無人機、俄烏首批千人換俘完成、ANT解鎖首日盤中跌7%、Nvidia股價較10月腰斬蒸發$2.9兆、Nemotron 3.5 Decision 8B開源路由模型",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-16-G20-Closes-Iran-Blockade-Taiex-Drops.md"
+    },
+    {
       "date": "2026-12-15",
       "title": "OpenAI Skydive語音桌面代理發布GPT-6.1 Terra驅動、ANT鎖定期12/15到期303M股解鎖盤前跌4%Jefferies目標$165、Gaberil隱藏推理語言持續發酵LessWrong稱最佳情境、Claude Design獨立站今日關閉併入對話流、DeepSeek V4.1 Flash-1214 MIT開源自主桌面控制、Zotero MCP遭供應鏈攻擊0.18.1植入木馬、Amodei 60 Minutes稱AI不可預測獲Time年度風雲人物、Pluto揭逾百MCP伺服器漏洞",
       "category": "daily-newspaper-ai",
