@@ -22,6 +22,12 @@
   ],
   "articles": [
     {
+      "date": "2026-12-17",
+      "title": "北京稱川普G20晚宴願增售晶片美方未確認、台股V型反轉漲764點收36866、台北上海雙城論壇簽兩MOU、GEODNET基準站國安疑慮47座查緝、美股反彈S&P+1.2%Nasdaq+1.5%晶片股漲6.3%、TSMC德州$226億新廠州長確認、ANT 12/21納入Nasdaq-100、全球碳預算化石排放降0.4%土地利用推總量創新高",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-17-Trump-Chips-Signal-Markets-Rebound.md"
+    },
+    {
       "date": "2026-12-16",
       "title": "Anthropic代理規模報告43K並行代理三分之一token互驗、ANT解鎖日不跌反創新高$131.84分析師共識$152、Skydive連續視訊流17倍速、Nemotron 3.5 Decision 8B路由模型預告、HexStrike AI滲透框架遭濫用攻擊Citrix、韓國Samsung SDS/LG CNS/SKT加入CPN、Datasette Advent Day 15、HN AI焦慮討論730留言",
       "category": "daily-newspaper-ai",
