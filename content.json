@@ -23,6 +23,12 @@
   "articles": [
     {
       "date": "2026-12-17",
+      "title": "v2.1.347 /eval-builder上線可量化調校code-review、Plugins API正式GA 18端點脫離beta、Noca MCP Server 12/16發布細粒度權限、JasperX MCP產品資料管理、DeepSeek V4.1 Flash-1214宣稱超越Sonnet 5.5、HN #1開源開放權重AI國會請願901分、AI攻擊工具技術債追繳、LLM無損壓縮加速",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-17-Eval-Builder-Ships-Plugins-GA.md"
+    },
+    {
+      "date": "2026-12-17",
       "title": "北京稱川普G20晚宴願增售晶片美方未確認、台股V型反轉漲764點收36866、台北上海雙城論壇簽兩MOU、GEODNET基準站國安疑慮47座查緝、美股反彈S&P+1.2%Nasdaq+1.5%晶片股漲6.3%、TSMC德州$226億新廠州長確認、ANT 12/21納入Nasdaq-100、全球碳預算化石排放降0.4%土地利用推總量創新高",
       "category": "daily-newspaper",
       "file": "Journal/01_Daily_Newspaper/2026-12-17-Trump-Chips-Signal-Markets-Rebound.md"
