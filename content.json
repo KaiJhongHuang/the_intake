@@ -23,6 +23,12 @@
   "articles": [
     {
       "date": "2026-12-18",
+      "title": "Claude Conjectures生物猜想目錄$1億撥款4項實驗驗證、Mistral 5 Nano/Flash開源預覽422B與95B挑戰中國模型、Claude Code雙向語音beta上線SSH GA、v2.1.349子代理上限升至64 MCP事件訂閱、Datasette Advent Day16 Enrichments代理支援Day17 Paper協作文件、HN #1 Mistral5 #4 Conjectures、Fable Next路由未確認",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-18-Conjectures-Ship-Mistral5-Voice-Beta.md"
+    },
+    {
+      "date": "2026-12-18",
       "title": "央行升息半碼至2.125%同步鬆綁房市四管制、台股大漲1401點收38267、美國會通過中國聯網汽車禁令送交總統、川習晶片談話美方否認政策轉向、TSMC ADR漲6.47%德州2nm新廠動工、MIT年終72%美國人認AI太快、太陽能首次成全球最大新增能源",
       "category": "daily-newspaper",
       "file": "Journal/01_Daily_Newspaper/2026-12-18-CBC-Hikes-Taiex-Rallies-Vehicle-Ban.md"
