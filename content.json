@@ -22,6 +22,12 @@
   ],
   "articles": [
     {
+      "date": "2026-12-18",
+      "title": "央行升息半碼至2.125%同步鬆綁房市四管制、台股大漲1401點收38267、美國會通過中國聯網汽車禁令送交總統、川習晶片談話美方否認政策轉向、TSMC ADR漲6.47%德州2nm新廠動工、MIT年終72%美國人認AI太快、太陽能首次成全球最大新增能源",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-18-CBC-Hikes-Taiex-Rallies-Vehicle-Ban.md"
+    },
+    {
       "date": "2026-12-17",
       "title": "v2.1.347 /eval-builder上線可量化調校code-review、Plugins API正式GA 18端點脫離beta、Noca MCP Server 12/16發布細粒度權限、JasperX MCP產品資料管理、DeepSeek V4.1 Flash-1214宣稱超越Sonnet 5.5、HN #1開源開放權重AI國會請願901分、AI攻擊工具技術債追繳、LLM無損壓縮加速",
       "category": "daily-newspaper-ai",
