@@ -22,6 +22,12 @@
   ],
   "articles": [
     {
+      "date": "2026-12-19",
+      "title": "台股劇震1278點收漲170點成交破兆、立院同意普發一萬先行動支目標年前發放、美股四巫日S&P收7301連三漲Dow+600、美光Q1營收$636億超預期盤後跌6%、北京確認中美貿易休戰延長至1/10後、TSMC魏哲家點名設備商為產能瓶頸、俄續襲基輔至少7死換俘逾3000人持續中",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-19-Taiex-Swings-Cash-Advance-Quad-Witching.md"
+    },
+    {
       "date": "2026-12-18",
       "title": "Claude Conjectures生物猜想目錄$1億撥款4項實驗驗證、Mistral 5 Nano/Flash開源預覽422B與95B挑戰中國模型、Claude Code雙向語音beta上線SSH GA、v2.1.349子代理上限升至64 MCP事件訂閱、Datasette Advent Day16 Enrichments代理支援Day17 Paper協作文件、HN #1 Mistral5 #4 Conjectures、Fable Next路由未確認",
       "category": "daily-newspaper-ai",
