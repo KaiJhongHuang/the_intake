@@ -28,6 +28,12 @@
       "file": "Journal/01_Daily_Newspaper/2026-12-19-Taiex-Swings-Cash-Advance-Quad-Witching.md"
     },
     {
+      "date": "2026-12-19",
+      "title": "Nature刊文評析Claude Conjectures 270項生物猜想$1億撥款學界反應兩極、Google FTC $10億和解允許學校關閉AI為COPPA史上最高罰款、HN爆文「I don't want your Claude output」1800+分引爆AI slop辯論、Allstate揭AI驅動網攻持續數週CEO致函客戶、ANT FTSE全球指數12/21生效倒數、Mistral 5權重上架HuggingFace與OpenRouter社群整理自託管指南",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-19-Nature-Conjectures-FTC-Schools-AI-Slop.md"
+    },
+    {
       "date": "2026-12-18",
       "title": "Claude Conjectures生物猜想目錄$1億撥款4項實驗驗證、Mistral 5 Nano/Flash開源預覽422B與95B挑戰中國模型、Claude Code雙向語音beta上線SSH GA、v2.1.349子代理上限升至64 MCP事件訂閱、Datasette Advent Day16 Enrichments代理支援Day17 Paper協作文件、HN #1 Mistral5 #4 Conjectures、Fable Next路由未確認",
       "category": "daily-newspaper-ai",
