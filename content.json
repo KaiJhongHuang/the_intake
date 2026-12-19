@@ -22,6 +22,36 @@
   ],
   "articles": [
     {
+      "date": "2026-12-20",
+      "title": "Perplexity for Engineering model-agnostic編碼CLI上線AA Index 60.2分、Hydra 1 Flash 321B MIT開源附Rust推論引擎、Claude Code v2.1.352 /code-review --stack堆疊分支審查112項變更、v2.1.350沙盒強化unicode修復、EFF Just the Links擴充隱藏AI搜尋摘要、Gemini Helium識別碼現身Antigravity未確認、HN AI授權辯論升溫、ANT FTSE全球指數12/21生效T-1",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-20-Perplexity-Engineering-Hydra-MIT-V352.md"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "台南雙警案二審改判無期檢方上訴、北市李四川公布小內閣四成女性3位八年級生、花蓮驗票游淑貞238票勝出、北海道外海7.2地震海嘯注意報、安理會通過撤出駐黎維和部隊俄中棄權、Anthropic洽$170億貸款購Nvidia晶片Goldman Apollo參與、Perplexity Hydra 1 Flash 321B開源MIT授權",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-20-Hokkaido-Quake-Tainan-Retrial-Anthropic-Loan.md"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "台股劇震1278點收漲170點成交破兆、立院同意普發一萬先行動支目標年前發放、美股四巫日S&P收7301連三漲Dow+600、美光Q1營收$636億超預期盤後跌6%、北京確認中美貿易休戰延長至1/10後、TSMC魏哲家點名設備商為產能瓶頸、俄續襲基輔至少7死換俘逾3000人持續中",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-19-Taiex-Swings-Cash-Advance-Quad-Witching.md"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Nature刊文評析Claude Conjectures 270項生物猜想$1億撥款學界反應兩極、Google FTC $10億和解允許學校關閉AI為COPPA史上最高罰款、HN爆文「I don't want your Claude output」1800+分引爆AI slop辯論、Allstate揭AI驅動網攻持續數週CEO致函客戶、ANT FTSE全球指數12/21生效倒數、Mistral 5權重上架HuggingFace與OpenRouter社群整理自託管指南",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-19-Nature-Conjectures-FTC-Schools-AI-Slop.md"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Claude Conjectures生物猜想目錄$1億撥款4項實驗驗證、Mistral 5 Nano/Flash開源預覽422B與95B挑戰中國模型、Claude Code雙向語音beta上線SSH GA、v2.1.349子代理上限升至64 MCP事件訂閱、Datasette Advent Day16 Enrichments代理支援Day17 Paper協作文件、HN #1 Mistral5 #4 Conjectures、Fable Next路由未確認",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-18-Conjectures-Ship-Mistral5-Voice-Beta.md"
+    },
+    {
       "date": "2026-12-18",
       "title": "央行升息半碼至2.125%同步鬆綁房市四管制、台股大漲1401點收38267、美國會通過中國聯網汽車禁令送交總統、川習晶片談話美方否認政策轉向、TSMC ADR漲6.47%德州2nm新廠動工、MIT年終72%美國人認AI太快、太陽能首次成全球最大新增能源",
       "category": "daily-newspaper",
