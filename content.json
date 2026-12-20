@@ -22,6 +22,12 @@
   ],
   "articles": [
     {
+      "date": "2026-12-21",
+      "title": "以色列最大規模反Eisenkot抗議43警傷、德黑蘭近郊汽車炸彈2死疑暗殺、俄襲札波羅熱4死65傷烏再攻克里米亞大橋、台北馬拉松58國參賽國際跑者破5000創新高、冷氣團低溫特報合歡山積雪、ANT週一納入Nasdaq-100及FTSE全球指數被動買盤估逾百億美元、美國務院駁北京引述川普台灣談話",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-21-Israel-Protests-Tehran-Blast-ANT-Rebalance.md"
+    },
+    {
       "date": "2026-12-20",
       "title": "Perplexity for Engineering model-agnostic編碼CLI上線AA Index 60.2分、Hydra 1 Flash 321B MIT開源附Rust推論引擎、Claude Code v2.1.352 /code-review --stack堆疊分支審查112項變更、v2.1.350沙盒強化unicode修復、EFF Just the Links擴充隱藏AI搜尋摘要、Gemini Helium識別碼現身Antigravity未確認、HN AI授權辯論升溫、ANT FTSE全球指數12/21生效T-1",
       "category": "daily-newspaper-ai",
