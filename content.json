@@ -22,6 +22,12 @@
   ],
   "articles": [
     {
+      "date": "2026-12-22",
+      "title": "美無煙煤關稅台灣15%、台北斷崖式降溫鄭明典驚、Anthropic Opus 5.6與OpenAI GPT-Ada同日發布AI競爭升溫、美股連四漲道瓊+225 S&P+0.66%、ANT正式納入Nasdaq-100五進五出、烏攻克里米亞大橋鐵路俄改渡輪、以空襲加薩11死法外長入加薩、安理會秘書長繼任第11次落空",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-22-Dual-AI-Launch-Markets-Rally.md"
+    },
+    {
       "date": "2026-12-21",
       "title": "Anthropic下一代Opus封鎖LLM預訓練研究黃仁勳Musk批評DeClaude抵制潮、ANT今日納入Nasdaq-100與FTSE全球指數被動買盤估$127億、Claude Code v2.1.353 MCP伺服器技能GA、洽$170億貸款購Nvidia晶片Goldman Apollo Blackstone、Datasette Advent Day18開放資料入庫、HexStrike AI趨勢+654星、EFF Just the Links持續報導、HN 12月開發者展示Claude代理harness",
       "category": "daily-newspaper-ai",
