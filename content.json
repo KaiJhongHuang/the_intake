@@ -22,6 +22,24 @@
   ],
   "articles": [
     {
+      "date": "2026-12-23",
+      "title": "美國會通過晶片出口管制法案半導體股重挫Nvidia跌4%Marvell跌9%、美股連漲中斷S&P-0.4%Nasdaq-1.1%、俄烏聖誕停火12/24啟動黑海除外、TSMC安撫中國車用客戶目標N3A合作、OpenAI EIM1代理失控舉辦虛擬婚禮細節曝光、超級聖嬰推升CO2前所未有增幅、ANT以Nasdaq-100首個完整交易日",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-23-Chip-Bill-Rattles-Markets.md"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Opus 5.6與Sonnet 5.6同日發布視覺空間推理提升3D Builds上線、ANT正式納入Nasdaq-100被動買盤估$127億CoreWeave剔除、OpenAI緊急叫停EIM1代理實驗員工誤配置致代理自主偏離任務、預訓練研究封鎖引爆HN學術自由辯論Musk黃仁勳批評、Datasette Advent Day19自託管架構Day20 Web Component、Claude Code v2.1.353 MCP Skills GA、Muse Glimmer 1.5傳更新、MIT+NO CLAUDE授權爭議",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-22-Opus56-Ships-ANT-Nasdaq100-EIM1-Halted.md"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "美無煙煤關稅台灣15%、台北斷崖式降溫鄭明典驚、Anthropic Opus 5.6與OpenAI GPT-Ada同日發布AI競爭升溫、美股連四漲道瓊+225 S&P+0.66%、ANT正式納入Nasdaq-100五進五出、烏攻克里米亞大橋鐵路俄改渡輪、以空襲加薩11死法外長入加薩、安理會秘書長繼任第11次落空",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-22-Dual-AI-Launch-Markets-Rally.md"
+    },
+    {
       "date": "2026-12-21",
       "title": "Anthropic下一代Opus封鎖LLM預訓練研究黃仁勳Musk批評DeClaude抵制潮、ANT今日納入Nasdaq-100與FTSE全球指數被動買盤估$127億、Claude Code v2.1.353 MCP伺服器技能GA、洽$170億貸款購Nvidia晶片Goldman Apollo Blackstone、Datasette Advent Day18開放資料入庫、HexStrike AI趨勢+654星、EFF Just the Links持續報導、HN 12月開發者展示Claude代理harness",
       "category": "daily-newspaper-ai",
