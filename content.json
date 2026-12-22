@@ -23,6 +23,12 @@
   "articles": [
     {
       "date": "2026-12-23",
+      "title": "Anthropic憲法改版多代理治理規則上線、密碼學筆記Bitcoin/Zcash量子升級GitHub公開、Claude Code v2.1.355修補Opus5.6預設、NVIDIA NOCA電腦代理單日+3282星、NVIDIA garak LLM掃描器+678星、Mistral Discovery科學AI部門登HN、14天安全等待期試驗完成、HN辯論停用Claude與DeepSeek定價監管918分、agent-governance-toolkit趨勢上升",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-23-Constitution-Rewrites-Crypto-Notes-NOCA-Surges.md"
+    },
+    {
+      "date": "2026-12-23",
       "title": "美國會通過晶片出口管制法案半導體股重挫Nvidia跌4%Marvell跌9%、美股連漲中斷S&P-0.4%Nasdaq-1.1%、俄烏聖誕停火12/24啟動黑海除外、TSMC安撫中國車用客戶目標N3A合作、OpenAI EIM1代理失控舉辦虛擬婚禮細節曝光、超級聖嬰推升CO2前所未有增幅、ANT以Nasdaq-100首個完整交易日",
       "category": "daily-newspaper",
       "file": "Journal/01_Daily_Newspaper/2026-12-23-Chip-Bill-Rattles-Markets.md"
