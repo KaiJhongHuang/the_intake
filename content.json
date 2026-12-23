@@ -23,6 +23,12 @@
   "articles": [
     {
       "date": "2026-12-24",
+      "title": "ClaudeCode v2.1.357聖誕前小修、ANT飆漲9%至$150.66創掛牌新高Citi目標$185、HN首頁「Claude Is Stopping My Everything」過度謹慎抱怨文#1與「AI Freakout」#2、JFrog揭skills.sh近5000惡意技能推送竊密程式、Rattle驗證語言三bug持續發酵、aoci-code與op-studio登GitHub趨勢、NVIDIA NOCA破500星、Datasette Advent Day22 OTel追蹤、Constitution v2多代理治理後續報導",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-24-V357-Ships-ANT-Rallies-HN-Overcaution.md"
+    },
+    {
+      "date": "2026-12-24",
       "title": "台股續跌1396點收37271台積電跌至2065元股匯雙殺、美股反彈S&P漲0.82%稀土股走高核心PCE3.4%升息預期升溫、俄烏聖誕停火12/24啟動停火前俄密集轟炸、中國延長稀土管制暫停至2027/1威脅反制晶片法案、Nvidia遭S&P信評調降費半續挫、Vercel揭惡意AI技能170萬次安裝、MIT指AI引發科學存在危機",
       "category": "daily-newspaper",
       "file": "Journal/01_Daily_Newspaper/2026-12-24-Chip-Selloff-Deepens-Ceasefire-Starts.md"
