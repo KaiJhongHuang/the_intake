@@ -22,6 +22,12 @@
   ],
   "articles": [
     {
+      "date": "2026-12-24",
+      "title": "台股續跌1396點收37271台積電跌至2065元股匯雙殺、美股反彈S&P漲0.82%稀土股走高核心PCE3.4%升息預期升溫、俄烏聖誕停火12/24啟動停火前俄密集轟炸、中國延長稀土管制暫停至2027/1威脅反制晶片法案、Nvidia遭S&P信評調降費半續挫、Vercel揭惡意AI技能170萬次安裝、MIT指AI引發科學存在危機",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-24-Chip-Selloff-Deepens-Ceasefire-Starts.md"
+    },
+    {
       "date": "2026-12-23",
       "title": "Anthropic憲法改版多代理治理規則上線、密碼學筆記Bitcoin/Zcash量子升級GitHub公開、Claude Code v2.1.355修補Opus5.6預設、NVIDIA NOCA電腦代理單日+3282星、NVIDIA garak LLM掃描器+678星、Mistral Discovery科學AI部門登HN、14天安全等待期試驗完成、HN辯論停用Claude與DeepSeek定價監管918分、agent-governance-toolkit趨勢上升",
       "category": "daily-newspaper-ai",
