@@ -22,6 +22,12 @@
   ],
   "articles": [
     {
+      "date": "2026-12-25",
+      "title": "台股反彈漲768點收38040三大法人買超246億、美中貿易休戰延長六個月至2027年7月、俄烏聖誕停火生效雙方互控違約澤倫斯基願延長、S&P500七日累漲7.8%費半週跌4.4%、晶片法案恐遭袋內否決TSMC跌25%分析師看漲190%、全台急凍寒流探6度、比特幣聖誕反彈漲6%至$49800",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-25-Ceasefire-Begins-Trade-Truce-Extended.md"
+    },
+    {
       "date": "2026-12-24",
       "title": "ClaudeCode v2.1.357聖誕前小修、ANT飆漲9%至$150.66創掛牌新高Citi目標$185、HN首頁「Claude Is Stopping My Everything」過度謹慎抱怨文#1與「AI Freakout」#2、JFrog揭skills.sh近5000惡意技能推送竊密程式、Rattle驗證語言三bug持續發酵、aoci-code與op-studio登GitHub趨勢、NVIDIA NOCA破500星、Datasette Advent Day22 OTel追蹤、Constitution v2多代理治理後續報導",
       "category": "daily-newspaper-ai",
