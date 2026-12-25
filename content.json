@@ -22,6 +22,18 @@
   ],
   "articles": [
     {
+      "date": "2026-12-26",
+      "title": "聖誕日極靜Datasette聖誕日曆全25天完結Day25用Claude Code開發sparklines插件、Day24 dbshare.town以AT Protocol分享SQLite、earendil-works/pi持續登趨勢、Altman提聯邦AI監管五原則持續發酵、Motley Fool推薦ANT勝CoreWeave、ANT聖誕休市收$157近歷史高",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-26-Datasette-Advent-Finale-Holiday-Quiet.md"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "22縣市長就職議長選舉藍14綠3無黨籍5、俄烏聖誕停火到期結束歐洲七國延長遭拒、川普表態簽晶片出口管制法案中國揚言報復、美中休戰確認延至2027年7月、寒流持續竹苗探6度、比特幣$12B選擇權到期、S&P七連漲聖誕休市",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-26-Inauguration-Day-Ceasefire-Ends-Chip-Bill.md"
+    },
+    {
       "date": "2026-12-25",
       "title": "台股反彈漲768點收38040三大法人買超246億、美中貿易休戰延長六個月至2027年7月、俄烏聖誕停火生效雙方互控違約澤倫斯基願延長、S&P500七日累漲7.8%費半週跌4.4%、晶片法案恐遭袋內否決TSMC跌25%分析師看漲190%、全台急凍寒流探6度、比特幣聖誕反彈漲6%至$49800",
       "category": "daily-newspaper",
