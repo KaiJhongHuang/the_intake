@@ -22,6 +22,12 @@
   ],
   "articles": [
     {
+      "date": "2026-12-27",
+      "title": "俄軍停火到期恢復攻擊至少2死、寒流27日清晨最冷竹苗探6度、川普晶片法案態度反覆Axios報否決聲音、荷蘭法院禁Meta智慧眼鏡銷售並禁AI訓練、芬蘭二戰後首次擊落俄方飛行物、巴基斯坦葬禮炸彈27死、美股聖誕週末休市S&P七連漲7.8%收7431",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-27-Strikes-Resume-Cold-Peak-Meta-Ban.md"
+    },
+    {
       "date": "2026-12-26",
       "title": "聖誕日極靜Datasette聖誕日曆全25天完結Day25用Claude Code開發sparklines插件、Day24 dbshare.town以AT Protocol分享SQLite、earendil-works/pi持續登趨勢、Altman提聯邦AI監管五原則持續發酵、Motley Fool推薦ANT勝CoreWeave、ANT聖誕休市收$157近歷史高",
       "category": "daily-newspaper-ai",
