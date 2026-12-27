@@ -23,6 +23,12 @@
   "articles": [
     {
       "date": "2026-12-28",
+      "title": "週末假期極靜Things 3.26 MCP公測Claude與ChatGPT管理待辦、Willison連結Alex Chan脫離GitHub改靜態Git託管、SpannerCG獨立測試喜憂參半、Oxium Rust行動MCP開源、Claude Code v2.1.358聖誕小修、Google Flow Agent 60秒多鏡AI影片、TRACE Act身分驗證法案開源陣營反對、ANT週末休市$157.05近歷史高",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-28-Weekend-Quiet-Things-MCP-Static-Git.md"
+    },
+    {
+      "date": "2026-12-28",
       "title": "台鐵2天多次出軌運安會調查、以色列擊殺真主黨參謀長Abu Issa六月來首炸貝魯特近郊、俄停火到期73無人機23飛彈襲基輔3000棟失暖、芬蘭確認擊落物疑為俄巡弋飛彈聖誕日再偵俄機入侵、塞爾維亞總統大選投票、中國完成美貿易壁壘調查暫不公布、美股台股週末休市S&P收7431",
       "category": "daily-newspaper",
       "file": "Journal/01_Daily_Newspaper/2026-12-28-Hezbollah-Chief-Killed-Serbia-Votes.md"
