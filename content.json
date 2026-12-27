@@ -22,6 +22,36 @@
   ],
   "articles": [
     {
+      "date": "2026-12-28",
+      "title": "台鐵2天多次出軌運安會調查、以色列擊殺真主黨參謀長Abu Issa六月來首炸貝魯特近郊、俄停火到期73無人機23飛彈襲基輔3000棟失暖、芬蘭確認擊落物疑為俄巡弋飛彈聖誕日再偵俄機入侵、塞爾維亞總統大選投票、中國完成美貿易壁壘調查暫不公布、美股台股週末休市S&P收7431",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-28-Hezbollah-Chief-Killed-Serbia-Votes.md"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "HN激辯Anthropic opt-out對話是否用於RL環境252+分、開源AI華盛頓遊說戰1900+分登年度熱文、Nvidia Nemotron Coalition自建前沿模型1270+分、Osmo Film Set MCP首度讓AI代理操控ARRI/RED/Sony攝影機、JFrog LeaderboardCoup上修至萬級惡意技能、future-agi評估平台單日+1180星、Social9 MCP 73工具管理11社群平台、ANT假期後盤後$157.86近歷史高",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-27-RL-Traces-Debate-Open-Source-Lobby.md"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "俄軍停火到期恢復攻擊至少2死、寒流27日清晨最冷竹苗探6度、川普晶片法案態度反覆Axios報否決聲音、荷蘭法院禁Meta智慧眼鏡銷售並禁AI訓練、芬蘭二戰後首次擊落俄方飛行物、巴基斯坦葬禮炸彈27死、美股聖誕週末休市S&P七連漲7.8%收7431",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-27-Strikes-Resume-Cold-Peak-Meta-Ban.md"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "聖誕日極靜Datasette聖誕日曆全25天完結Day25用Claude Code開發sparklines插件、Day24 dbshare.town以AT Protocol分享SQLite、earendil-works/pi持續登趨勢、Altman提聯邦AI監管五原則持續發酵、Motley Fool推薦ANT勝CoreWeave、ANT聖誕休市收$157近歷史高",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-26-Datasette-Advent-Finale-Holiday-Quiet.md"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "22縣市長就職議長選舉藍14綠3無黨籍5、俄烏聖誕停火到期結束歐洲七國延長遭拒、川普表態簽晶片出口管制法案中國揚言報復、美中休戰確認延至2027年7月、寒流持續竹苗探6度、比特幣$12B選擇權到期、S&P七連漲聖誕休市",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-26-Inauguration-Day-Ceasefire-Ends-Chip-Bill.md"
+    },
+    {
       "date": "2026-12-25",
       "title": "台股反彈漲768點收38040三大法人買超246億、美中貿易休戰延長六個月至2027年7月、俄烏聖誕停火生效雙方互控違約澤倫斯基願延長、S&P500七日累漲7.8%費半週跌4.4%、晶片法案恐遭袋內否決TSMC跌25%分析師看漲190%、全台急凍寒流探6度、比特幣聖誕反彈漲6%至$49800",
       "category": "daily-newspaper",
