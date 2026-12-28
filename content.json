@@ -22,6 +22,12 @@
   ],
   "articles": [
     {
+      "date": "2026-12-29",
+      "title": "美軍精準打擊古巴哈瓦那船塢川普稱尚未結束古巴擬斷交、塞爾維亞學生候選人Saičić以85%壓倒性當選總統終結Vučić時代、晶片出口管制法案將1/2自動生效中國揚言反制、鄭正鈐國會辦公室遭搜索凌晨移送複訊、台股跌169點收37870盤中震盪千點、俄恢復攻擊烏至少4死基輔再停電、以軍擊殺真主黨參謀長Abu Issa黎巴嫩稱危險升級",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-29-US-Strikes-Cuba-Serbia-Landslide.md"
+    },
+    {
       "date": "2026-12-28",
       "title": "週末假期極靜Things 3.26 MCP公測Claude與ChatGPT管理待辦、Willison連結Alex Chan脫離GitHub改靜態Git託管、SpannerCG獨立測試喜憂參半、Oxium Rust行動MCP開源、Claude Code v2.1.358聖誕小修、Google Flow Agent 60秒多鏡AI影片、TRACE Act身分驗證法案開源陣營反對、ANT週末休市$157.05近歷史高",
       "category": "daily-newspaper-ai",
