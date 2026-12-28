@@ -23,6 +23,12 @@
   "articles": [
     {
       "date": "2026-12-29",
+      "title": "Umber Finch裝置指紋模組遭移除Claude Desktop隱私反彈、Defense Access身份驗證XSS稽核門檻HN持續討論、FastAPI內建MCP伺服器端點上線、Sprouts Data商業資料MCP發布、Mistral傳新外洩遭否認、LiteLoaderCC驗證移除完成、BIS公報AI債務$1.5兆、ANT週末盤$154近歷史高",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-29-Umber-Finch-Removed-Defense-Access-Debate.md"
+    },
+    {
+      "date": "2026-12-29",
       "title": "美軍精準打擊古巴哈瓦那船塢川普稱尚未結束古巴擬斷交、塞爾維亞學生候選人Saičić以85%壓倒性當選總統終結Vučić時代、晶片出口管制法案將1/2自動生效中國揚言反制、鄭正鈐國會辦公室遭搜索凌晨移送複訊、台股跌169點收37870盤中震盪千點、俄恢復攻擊烏至少4死基輔再停電、以軍擊殺真主黨參謀長Abu Issa黎巴嫩稱危險升級",
       "category": "daily-newspaper",
       "file": "Journal/01_Daily_Newspaper/2026-12-29-US-Strikes-Cuba-Serbia-Landslide.md"
