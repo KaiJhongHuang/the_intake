@@ -22,6 +22,30 @@
   ],
   "articles": [
     {
+      "date": "2026-12-31",
+      "title": "Claude Desktop再曝Sift與Glistening Summit指紋工具HN首頁六則鎖定Anthropic隱私、晶片出口管制法明日自動生效川普放棄簽署、五州AI法規1/1施行最後倒數、最新版仍透過Sift傳音訊GPU指紋、Gemini CLI金鑰遭惡意PR竊取、ZeroHedge指含遠端觸發掃描、AppleInsider籲更新移除追蹤",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-31-Sift-Glistening-Summit-Chip-Law-Eve.md"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "晶片出口管制法案明日自動生效川普不簽不否決、Fed會議紀要確認鷹派2027再升息美股續跌、川普普丁通話40分鐘談烏克蘭古巴、美中安理會古巴空襲交鋒、TSMC傳2027資本支出$800-850億先進製程漲價、Google SEC揭Gemini程式碼遭竊、台股收漲301點至39075",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-31-Chip-Law-Eve-Fed-Hawks-Trump-Putin-Call.md"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Anthropic正式回應Umber Finch隱私爭議ANT反彈至$158.85、前員工宣誓證詞指控OpenAI與Anthropic放寬安全標準四州訴訟持續、五州六部AI法規1/1生效倒數、中國日均AI token用量突破1.2千兆半年翻倍、日本內閣通過¥13.1兆AI半導體投資框架、Claude Code v2.1.358年末最後版",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2026-12-30-ANT-Rebounds-Safety-Lawsuit-State-AI-Laws.md"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "古巴與美正式斷交川普稱第一階段、賴清德回應川普「台灣是中國」稱台灣就是台灣、台股年底作帳大漲904點收38774、塞爾維亞Saičić以84%壓倒性當選總統、晶片出口管制法案倒數1/1生效中國揚言反制、俄烏同意跨年停火擬再換俘700人、TSMC傳2027漲價5-10%",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2026-12-30-Cuba-Severs-Ties-Taiwan-Rebuts-Trump.md"
+    },
+    {
       "date": "2026-12-29",
       "title": "Umber Finch裝置指紋模組遭移除Claude Desktop隱私反彈、Defense Access身份驗證XSS稽核門檻HN持續討論、FastAPI內建MCP伺服器端點上線、Sprouts Data商業資料MCP發布、Mistral傳新外洩遭否認、LiteLoaderCC驗證移除完成、BIS公報AI債務$1.5兆、ANT週末盤$154近歷史高",
       "category": "daily-newspaper-ai",
