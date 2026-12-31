@@ -23,6 +23,12 @@
   "articles": [
     {
       "date": "2027-01-01",
+      "title": "跨年夜偏靜Advisor 1/5關閉倒數五州AI法規今日生效ANT跌近4%解鎖倒數、Anthropic攔截針對性網攻Google Gemini程式碼遭竊持續發酵、Umber Finch集體訴訟傳言未成案Musk稱切斷又恢復Anthropic存取、Enterprise預設值1月變更MCP技能1/21預設開啟、Pulse MCP與AWS Labs MCP年末修補",
+      "category": "daily-newspaper-ai",
+      "file": "Journal/02_Daily_Newspaper_AI/2027-01-01-Advisor-Sunset-State-AI-Laws-Live.md"
+    },
+    {
+      "date": "2027-01-01",
       "title": "晶片出口管制法1/1自動生效川普不簽不否決中國警告反制、川普簽中國聯網汽車禁令禁售15年、美股年終四連跌S&P僅漲6%為四年最弱、台股封關跌240點收38835全年漲近萬點新台幣創23年最低、俄烏跨年停火啟動、印控喀什米爾雪崩至少65死、五州AI法規1/1生效",
       "category": "daily-newspaper",
       "file": "Journal/01_Daily_Newspaper/2027-01-01-Chip-Law-Day-Markets-Slide.md"
