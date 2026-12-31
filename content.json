@@ -22,6 +22,12 @@
   ],
   "articles": [
     {
+      "date": "2027-01-01",
+      "title": "晶片出口管制法1/1自動生效川普不簽不否決中國警告反制、川普簽中國聯網汽車禁令禁售15年、美股年終四連跌S&P僅漲6%為四年最弱、台股封關跌240點收38835全年漲近萬點新台幣創23年最低、俄烏跨年停火啟動、印控喀什米爾雪崩至少65死、五州AI法規1/1生效",
+      "category": "daily-newspaper",
+      "file": "Journal/01_Daily_Newspaper/2027-01-01-Chip-Law-Day-Markets-Slide.md"
+    },
+    {
       "date": "2026-12-29",
       "title": "Umber Finch裝置指紋模組遭移除Claude Desktop隱私反彈、Defense Access身份驗證XSS稽核門檻HN持續討論、FastAPI內建MCP伺服器端點上線、Sprouts Data商業資料MCP發布、Mistral傳新外洩遭否認、LiteLoaderCC驗證移除完成、BIS公報AI債務$1.5兆、ANT週末盤$154近歷史高",
       "category": "daily-newspaper-ai",
